@@ -4,9 +4,9 @@ Das erste Projekt war ein Musikplayer für Senioren. Bereits der ließ sich in W
 
 Tja, und Claude hat gemacht. Aus der Werkstatt ist ein kleines Filmstudio geworden, mit Greenscreen, Kameraschiene und einem iPhone auf einem Gimbal. Dazu kommen Blender für die Kulissen und Ableton Live für die Musik. Ich stelle etwas vor die Kamera, und um fast alles Weitere kümmert sich Claude.
 
-[![Film auf YouTube ansehen](bilder/film-abspielen.jpg)](https://www.youtube.com/watch?v=XzxEAReuIGM)
+[![Film auf YouTube ansehen](bilder/film-abspielen.jpg)](https://www.youtube.com/watch?v=6tjyrzCdoyA)
 
-### [▶ Film auf YouTube ansehen](https://www.youtube.com/watch?v=XzxEAReuIGM)
+### [▶ Film auf YouTube ansehen](https://www.youtube.com/watch?v=6tjyrzCdoyA)
 
 *Christmas Vibecoding: der fertige Film, 100 Sekunden lang.*
 

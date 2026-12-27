@@ -1,7 +1,5 @@
 # Das KI-Produktvideo-Studio
 
-Thomas Ross
-
 Das erste Projekt war ein Musikplayer für Senioren. Bereits der ließ sich in Windeseile weit über ein MVP hinaus bauen. Der nächste Gedanke: Es wäre doch cool, davon Bilder zu haben. Noch viel cooler wäre ein Video. Und noch viel cooler … ach, Claude, mach doch mal bitte!
 
 Tja, und Claude hat gemacht. Aus der Werkstatt ist ein kleines Filmstudio geworden, mit Greenscreen, Kameraschiene und einem iPhone auf einem Gimbal. Dazu kommen Blender für die Kulissen und Ableton Live für die Musik. Ich stelle etwas vor die Kamera, und um fast alles Weitere kümmert sich Claude.

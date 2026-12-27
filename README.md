@@ -90,7 +90,7 @@ Gelöst haben wir es also zusammen: Einer hat Ohren, der andere kann messen. Vie
 
 ## Was bleibt da noch für mich?
 
-Ich fühle mich dabei ein bisschen wie Rick Rubin. Der Produzent hat mit Johnny Cash, Adele, den Beastie Boys, Slayer und den [Red Hot Chili Peppers](https://en.wikipedia.org/wiki/Return_of_the_Dream_Canteen) gearbeitet und erzählt trotzdem ganz entspannt, dass er kein Mischpult bedienen kann. Was er stattdessen mitbringt, sagte er im Interview mit [60 Minutes](https://www.cbsnews.com/news/rick-rubin-60-minutes-2023-01-15/) so:
+Ich fühle mich dabei ein bisschen wie Rick Rubin. Der Produzent hat mit Johnny Cash, Adele, den Beastie Boys, Slayer und den Red Hot Chili Peppers gearbeitet und erzählt trotzdem ganz entspannt, dass er kein Mischpult bedienen kann. Was er stattdessen mitbringt, sagte er im Interview mit [60 Minutes](https://www.cbsnews.com/news/rick-rubin-60-minutes-2023-01-15/) so:
 
 > „I know what I like and what I don’t like.“
 
@@ -156,9 +156,9 @@ Sicherheit geht vor: Kommt 0,3 Sekunden lang kein Befehl, bleibt der Schlitten s
 
 ### Vom Greenscreen in die Kulisse
 
-Schlitten, Gimbal und Zoom haben während der Fahrt mitgeschrieben, wo sie stehen. Daraus und aus festen Punkten im Bild berechnet Claude die Kamerabahn, am Display auf ein bis zwei Pixel genau. Diese Bahn geht als Datei an Blender.
+Schlitten, Gimbal und Zoom haben während der Fahrt mitgeschrieben, wo sie stehen. Daraus und aus festen Punkten im Bild berechnet Claude die Kamerabahn. Diese Bahn geht als Datei an Blender.
 
-Beim Freistellen reicht Grün allein nicht. Display, Fuß und Kabel sind räumlich eingemessen, deshalb weiß das Programm für jedes Bild, wo sie sein müssen. Danach kommen Kulisse, Schatten und Player übereinander, und der grüne Schimmer verschwindet aus den spiegelnden Teilen.
+Beim Freistellen reicht Grün allein nicht. Display, Fuß und Kabel sind räumlich eingemessen, deshalb weiß das Programm für jedes Bild, wo sie sein müssen. Danach kommt der Player auf die Kulisse, in der seine Schatten schon stecken, und der grüne Schimmer verschwindet aus den spiegelnden Teilen.
 
 Am kniffligsten war ein USB-Kabel, in dessen Geflecht plötzlich Löcher waren. Aufgefallen ist das mir beim Ansehen, nicht Claude.
 
@@ -172,7 +172,7 @@ Damit der Player nicht schwebt, stehen an seiner Stelle Platzhalter, die im Bild
 
 Knifflig war, dass nichts rutscht. Die gemessene Kamerabahn zitterte anfangs um rund zwei Pixel, und der Player wäre langsam über den Tisch gewandert. Also hat Claude die Bahn noch einmal an rund 1.400 festen Punkten im Bild ausgerichtet. Übrig blieb meist ein Fehler von gut einem halben Pixel.
 
-Dann rechnet der Windows-Rechner: 1.200 Bilder in Full HD, rund vier Sekunden pro Bild, zusammen knapp anderthalb Stunden. Zurück kommt ein Film der leeren Kulisse mit genau so vielen Bildern wie die echte Fahrt. Nur so passt beides Bild für Bild aufeinander.
+Dann rechnet der Windows-Rechner: 1.200 Bilder in Full HD, rund vier Sekunden pro Bild, zusammen knapp anderthalb Stunden. Zurück kommt ein Film der leeren Kulisse mit genauso vielen Bildern wie die echte Fahrt. Nur so passt beides Bild für Bild aufeinander.
 
 ### Schnitt
 

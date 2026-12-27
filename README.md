@@ -164,7 +164,7 @@ Am kniffligsten war ein USB-Kabel, in dessen Geflecht plötzlich Löcher waren. 
 
 ### Kulisse in Blender
 
-Die Idee: ein warmer Weihnachtstisch, auf dem der Player steht, als wäre er dort gefilmt worden. Vorne liegt die Holzplatte, dahinter verschwimmt das Zimmer mit Tannengrün, Kugeln, Kerzen und Geschenken. Weil die Kamera nie nach oben schaut, füllt der Tisch den größten Teil des Bildes, und das Zimmer zeigt sich nur im oberen Streifen.
+Die Idee: ein warmer Weihnachtstisch, auf dem der Player steht, als wäre er dort gefilmt worden. Vorne liegt die Holzplatte, dahinter verschwimmt das Zimmer mit Tannengrün, Kugeln, Kerzen und Geschenken. Weil die Kamera nie nach oben schaut, füllt der Tisch den größten Teil des Bildes, und das Zimmer zeigt sich nur im oberen Streifen. Scharf gestellt ist immer auf das Display, damit der Blick beim Player bleibt.
 
 Gebaut hat Claude das alles mit einem Python-Skript, das die Szene jederzeit genau gleich neu erzeugt. Nussbaumfurnier, Tannenzweige, Laterne und Zimmer sind Vorlagen von Poly Haven. Kugeln, Kerzen, Geschenke, Tannenzapfen und die Lichterkette mit 74 Lämpchen hat Claude selbst modelliert. Das Zimmer ist eigentlich ein Rundumfoto auf einer großen Kugel um den Tisch. So verschiebt es sich bei der Fahrt passend mit.
 

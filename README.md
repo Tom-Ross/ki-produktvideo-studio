@@ -162,9 +162,13 @@ Am kniffligsten war ein USB-Kabel, in dessen Geflecht plötzlich Löcher waren. 
 
 ### Kulisse in Blender
 
-Die Idee: ein warmer Weihnachtstisch, auf dem der Player steht, als wäre er dort gefilmt worden. Dafür fährt die virtuelle Kamera genau die Bahn aus der Werkstatt nach, und in der Mitte hält ein Platzhalter dem Player den Platz frei. Die Deko steht dahinter in der Unschärfe, damit der Blick beim Player bleibt.
+Die Idee: ein warmer Weihnachtstisch, auf dem der Player steht, als wäre er dort gefilmt worden. Vorne liegt die Holzplatte, dahinter verschwimmt das Zimmer mit Tannengrün, Kugeln, Kerzen und Geschenken. Weil die Kamera nie nach oben schaut, füllt der Tisch den größten Teil des Bildes, und das Zimmer zeigt sich nur im oberen Streifen.
 
-Zurück kommt ein Film der leeren Kulisse mit genau so vielen Bildern wie die echte Aufnahme. Nur so passt beides Bild für Bild aufeinander.
+Damit der Player nicht schwebt, stecken seine Schatten schon in der Kulisse: weiche für Gerät, Taster, Drehregler und Kabel, dunkle direkt unter den Füßen.
+
+Knifflig war, dass nichts rutscht. Die gemessene Kamerabahn zitterte anfangs um rund zwei Pixel, und der Player wäre langsam über den Tisch gewandert. Also hat Claude die Bahn noch einmal an rund 1.400 festen Punkten im Bild ausgerichtet. Übrig blieb meist ein Fehler von gut einem halben Pixel.
+
+Dann rechnet der Windows-Rechner: 1.200 Bilder in Full HD, rund vier Sekunden pro Bild, zusammen also etwa 80 Minuten. Zurück kommt ein Film der leeren Kulisse mit genau so vielen Bildern wie die echte Fahrt. Nur so passt beides Bild für Bild aufeinander.
 
 ### Schnitt
 

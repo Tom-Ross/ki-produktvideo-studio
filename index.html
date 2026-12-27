@@ -87,8 +87,10 @@ img[src$=".png"]{background:#fff}li{margin-bottom:10px}blockquote{font-size:1.5r
 <p>Beim Freistellen reicht Grün allein nicht. Display, Fuß und Kabel sind räumlich eingemessen, deshalb weiß das Programm für jedes Bild, wo sie sein müssen. Danach kommen Kulisse, Schatten und Player übereinander, und der grüne Schimmer verschwindet aus den spiegelnden Teilen.</p>
 <p>Am kniffligsten war ein USB-Kabel, in dessen Geflecht plötzlich Löcher waren. Aufgefallen ist das mir beim Ansehen, nicht Claude.</p>
 <h3>Kulisse in Blender</h3>
-<p>Die Idee: ein warmer Weihnachtstisch, auf dem der Player steht, als wäre er dort gefilmt worden. Dafür fährt die virtuelle Kamera genau die Bahn aus der Werkstatt nach, und in der Mitte hält ein Platzhalter dem Player den Platz frei. Die Deko steht dahinter in der Unschärfe, damit der Blick beim Player bleibt.</p>
-<p>Zurück kommt ein Film der leeren Kulisse mit genau so vielen Bildern wie die echte Aufnahme. Nur so passt beides Bild für Bild aufeinander.</p>
+<p>Die Idee: ein warmer Weihnachtstisch, auf dem der Player steht, als wäre er dort gefilmt worden. Vorne liegt die Holzplatte, dahinter verschwimmt das Zimmer mit Tannengrün, Kugeln, Kerzen und Geschenken. Weil die Kamera nie nach oben schaut, füllt der Tisch den größten Teil des Bildes, und das Zimmer zeigt sich nur im oberen Streifen.</p>
+<p>Damit der Player nicht schwebt, stecken seine Schatten schon in der Kulisse: weiche für Gerät, Taster, Drehregler und Kabel, dunkle direkt unter den Füßen.</p>
+<p>Knifflig war, dass nichts rutscht. Die gemessene Kamerabahn zitterte anfangs um rund zwei Pixel, und der Player wäre langsam über den Tisch gewandert. Also hat Claude die Bahn noch einmal an rund 1.400 festen Punkten im Bild ausgerichtet. Übrig blieb meist ein Fehler von gut einem halben Pixel.</p>
+<p>Dann rechnet der Windows-Rechner: 1.200 Bilder in Full HD, rund vier Sekunden pro Bild, zusammen also etwa 80 Minuten. Zurück kommt ein Film der leeren Kulisse mit genau so vielen Bildern wie die echte Fahrt. Nur so passt beides Bild für Bild aufeinander.</p>
 <h3>Schnitt</h3>
 <p>Ein Schnittprogramm gibt es nicht. Der Schnitt ist ein Python-Skript, in dem jede Szene mit Länge und Quelle steht, und FFmpeg baut daraus den Film. Alles liegt auf einem Taktraster: 120 Schläge pro Minute, ein Takt dauert zwei Sekunden.</p>
 <p>Die Texttafeln sind kleine Webseiten, die als durchsichtige Bilder darübergelegt werden. Fürs Hochformat wandert ein Ausschnitt durch den Querfilm, und darunter steht Text, weil viele Videos im Feed ohne Ton starten.</p>

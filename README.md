@@ -166,11 +166,13 @@ Am kniffligsten war ein USB-Kabel, in dessen Geflecht plötzlich Löcher waren. 
 
 Die Idee: ein warmer Weihnachtstisch, auf dem der Player steht, als wäre er dort gefilmt worden. Vorne liegt die Holzplatte, dahinter verschwimmt das Zimmer mit Tannengrün, Kugeln, Kerzen und Geschenken. Weil die Kamera nie nach oben schaut, füllt der Tisch den größten Teil des Bildes, und das Zimmer zeigt sich nur im oberen Streifen.
 
-Damit der Player nicht schwebt, stecken seine Schatten schon in der Kulisse: weiche für Gerät, Taster, Drehregler und Kabel, dunkle direkt unter den Füßen.
+Gebaut hat Claude das alles mit einem Python-Skript, das die Szene jederzeit genau gleich neu erzeugt. Nussbaumfurnier, Tannenzweige, Laterne und Zimmer sind Vorlagen von Poly Haven. Kugeln, Kerzen, Geschenke, Tannenzapfen und die Lichterkette mit 74 Lämpchen hat Claude selbst modelliert. Das Zimmer ist eigentlich ein Rundumfoto auf einer großen Kugel um den Tisch. So verschiebt es sich bei der Fahrt passend mit.
+
+Damit der Player nicht schwebt, stehen an seiner Stelle Platzhalter, die im Bild unsichtbar bleiben. Sie werfen aber Schatten und spiegeln sich im Tisch. Auch die beiden Werkstattlampen sind nachgebaut. Wo sie hängen, hat Claude aus ihrer Spiegelung im Display berechnet.
 
 Knifflig war, dass nichts rutscht. Die gemessene Kamerabahn zitterte anfangs um rund zwei Pixel, und der Player wäre langsam über den Tisch gewandert. Also hat Claude die Bahn noch einmal an rund 1.400 festen Punkten im Bild ausgerichtet. Übrig blieb meist ein Fehler von gut einem halben Pixel.
 
-Dann rechnet der Windows-Rechner: 1.200 Bilder in Full HD, rund vier Sekunden pro Bild, zusammen also etwa 80 Minuten. Zurück kommt ein Film der leeren Kulisse mit genau so vielen Bildern wie die echte Fahrt. Nur so passt beides Bild für Bild aufeinander.
+Dann rechnet der Windows-Rechner: 1.200 Bilder in Full HD, rund vier Sekunden pro Bild, zusammen knapp anderthalb Stunden. Zurück kommt ein Film der leeren Kulisse mit genau so vielen Bildern wie die echte Fahrt. Nur so passt beides Bild für Bild aufeinander.
 
 ### Schnitt
 
